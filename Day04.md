@@ -51,7 +51,7 @@ IP라고 하면 일반적으로 IPv4를 말함
 
 ![](https://cdn.lamanus.kr/wp-content/uploads/2019/05/29004638/59-3-2048x1152.png)
 
-
+[출처](https://lamanus.kr/59)
 
 
 ## chmod
