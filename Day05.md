@@ -49,7 +49,7 @@
 
 ## 커널과 쉘
 
-<img src = "https://user-images.githubusercontent.com/81368630/148644684-60d5058b-de79-46c6-8904-f358ef0e9c6c.png" width="25%" height="25%">
+<img src = "https://user-images.githubusercontent.com/81368630/148644684-60d5058b-de79-46c6-8904-f358ef0e9c6c.png" width="50%" height="50%">
 
 **쉘**
 
