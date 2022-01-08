@@ -146,7 +146,7 @@ day16
 
 ### if 문
 ```
-if [ -d backup ]; then
+if ! [ -d backup ]; then
 	mkdir backup
 fi
 ```
