@@ -149,5 +149,9 @@ sample.sh > /dev/null
 ```
 find . -name "*.cs"  | zip -@ "$FILENAME"".zip"  > /dev/null
 ```
+참고-쿠킴gist
 
-[참고 : 쿠킴gist](https://gist.github.com/ku-kim/7a5b07bca9813be101782fe3670396b2)
+zip -@ 옵션이 무엇인지 궁금해서 찾아보니까 아래와 같은 것을 알 수 있었다.
+
+[zip -@ 참고1](https://askubuntu.com/questions/674066/what-does-the-mean-when-zipping-a-file-in-unix)
+[zip -@ 참고2](https://folivora.tistory.com/77)
