@@ -43,7 +43,7 @@ addFirst() -> 굳이 말하자면 insert로 대신 가능
 	- 데이터를 0번째 index에 insert하려는 경우에는 newData의 nextNode를 head와 일치시킨 후 head를 newData로 변경하였다.
 	- 데이터를 0번째가 아닌 index에 insert하려는 경우에는 (index - 1) 노드의 nextNode를 newData의 nextNode에 대입한 후 (index - 1)의 nextNode를 newData를 가르키도록 했다. **insert 시 순서가 매우 중요하다** 
 ```java
-Public void insert(VideoData newData, int index) {
+public void insert(VideoData newData, int index) {
 	if (index == 0) {
 		newData.setNextNode(this.head);
 		this.head = newData;
