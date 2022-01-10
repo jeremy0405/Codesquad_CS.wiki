@@ -65,12 +65,12 @@ Public void insert(VideoData newData, int index) {
 
 **위의 순서로 한 경우**
 
-<img src = "https://user-images.githubusercontent.com/81368630/148777365-9574297f-c049-4f27-b805-376ac46240db.png" width="60%" height="40%">
+<img src = "https://user-images.githubusercontent.com/81368630/148777365-9574297f-c049-4f27-b805-376ac46240db.png" width="80%" height="60%">
 
 <br>
 
 **참조를 바꾸는 순서를 위와 반대로 한 경우**
 
-<img src = "https://user-images.githubusercontent.com/81368630/148777794-d97bf38a-ea07-4d5f-9c79-fbe228935322.png" width="60%" height="40%">
+<img src = "https://user-images.githubusercontent.com/81368630/148777794-d97bf38a-ea07-4d5f-9c79-fbe228935322.png" width="80%" height="60%">
 
 순서를 바꾸면 위와 같이 길을 잃게 된다. 이후에 참조되지 않은 모든 자료를 GC에 의해 잃게 될 수도 있다. 이를 방지하고자 tmp 값을 통해서 임시로 (index - 1)의 nextNode값을 저장할 수도 있지만 코드의 양을 늘리고 메모리를 더 사용할 필요는 없다.
