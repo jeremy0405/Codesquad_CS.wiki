@@ -63,13 +63,13 @@ Public void insert(VideoData newData, int index) {
 
 ### insert시 노드의 참조(nextNode)를 연산하는 순서가 중요한 이유
 
-**위의 순서로 한 경우**
+**위의 3번의 insert 순서로 한 경우**
 
 <img src = "https://user-images.githubusercontent.com/81368630/148777365-9574297f-c049-4f27-b805-376ac46240db.png" width="80%" height="60%">
 
 <br>
 
-**참조를 바꾸는 순서를 위와 반대로 한 경우**
+**참조를 바꾸는 순서를 3번의 insert와 반대로 한 경우**
 
 <img src = "https://user-images.githubusercontent.com/81368630/148777794-d97bf38a-ea07-4d5f-9c79-fbe228935322.png" width="80%" height="60%">
 
