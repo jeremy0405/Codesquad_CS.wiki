@@ -12,11 +12,11 @@ size()
 get(int index)
 insert(int index)
 delete(int index)
+addLast()
 
 // 미구현
-isEmpty()
-addFirst()
-addLast()
+isEmpty() -> return size == 0 으로 간단히 구현가능 필요없어보여서 생략
+addFirst() -> 굳이 말하자면 insert로 대신 가능
 ```
 
 미션을 수행하면서 단일 연결 리스트를 구현했다.
