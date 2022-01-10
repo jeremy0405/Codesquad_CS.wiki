@@ -61,7 +61,7 @@ Public void insert(VideoData newData, int index) {
 	- add 또는 insert 시에는 `size++`, delete 시에는 `size--` 를 통해 전역변수로 `size`를 관리하고 있었다. 이를 바로 반환해주었다. 
 
 
-### insert시 노드의 참조를 연산하는 순서가 중요한 이유
+### insert시 노드의 참조(nextNode)를 연산하는 순서가 중요한 이유
 
 **위의 순서로 한 경우**
 
