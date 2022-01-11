@@ -8,4 +8,4 @@ Codesquad CS 회고작성 Wiki
 
 ## Week2
 
-[Day06](https://github.com/jeremy0405/Codesquad/wiki/Day06)
+[Day06](https://github.com/jeremy0405/Codesquad/wiki/Day06), [Day07](https://github.com/jeremy0405/Codesquad/wiki/Day07)
