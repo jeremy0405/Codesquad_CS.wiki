@@ -50,6 +50,19 @@ public class TypeStorage {
 }
 ```
 
+Memory Class
+
+```java
+
+private final TypeStorage typeStorage = new TypeStorage();
+
+public void setSize(String type, int length) {
+
+	this.typeStorage.putType(type, length);
+}
+```
+
+
 ### 일급 컬렉션
 
 ```java
