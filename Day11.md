@@ -61,7 +61,11 @@ public void setSize(String type, int length) {
 	this.typeStorage.putType(type, length);
 }
 ```
+-> type에 대한 예외처리 로직이 모두 TypeStorage()로 들어가면서 Memory Class가 굉장히 단순화되었다.
 
+또한 TypeStorage 객체를 들고 다니기 용이해서 StackArea Class에도 TypeStorage 객체를 들고 다니며 사용하기 간편했다.
+
+<br>
 
 ### 일급 컬렉션
 
