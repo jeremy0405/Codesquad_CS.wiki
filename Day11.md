@@ -4,7 +4,9 @@
 
 <br>
 
-사실 자바에서 일급 컬렉션은 Wrapping한 Collection 외 다른 멤버 변수가 없는 상태를 말한다. 내가 구현한 `TypeStorage` 는 `typeMap` 이외에 `typeSet` 도 있기 때문에 일급 컬렉션은 아니다. -> 일급 컬렉션 인 척 하고 싶어서 흉내내었다고 표현했다. 😅
+~~사실 자바에서 일급 컬렉션은 Wrapping한 Collection 외 다른 멤버 변수가 없는 상태를 말한다. 내가 구현한 `TypeStorage` 는 `typeMap` 이외에 `typeSet` 도 있기 때문에 일급 컬렉션은 아니다. -> 일급 컬렉션 인 척 하고 싶어서 흉내내었다고 표현했다.~~ 😅
+
+Map에서 `containsKey()` 메서드를 이용해서 이미 key값이 존재하고 있는지를 체크할 수 있었다. 따라서 Set을 사용할 필요가 없어져 TypeStorage는 일급 컬렉션으로 리팩토링 할 수 있었다. 제 코드를 보시고 조언 해주신 `후`에게 정말 감사드린다 🙏 
 
 <br>
 
@@ -14,20 +16,18 @@ TypeStorage Class Code
 public class TypeStorage {
 
 	private final Map<String, Integer> typeMap;
-	private final Set<String> typeSet;
 
 	public TypeStorage() {
 		typeMap = new HashMap<>();
-		typeSet = new HashSet<>();
 	}
 
 	public void putType(String type, int length) {
-		if (this.typeSet.add(type)) {
-			this.typeMap.put(type, length);
-		} else {
+		if (this.typeMap.containsKey(type)) {
 			throw new IllegalArgumentException("이미 정의된 type입니다.");
 		}
 		validateLength(length);
+
+		this.typeMap.put(type, length);
 	}
 
 	private void validateLength(int length) {
@@ -39,7 +39,7 @@ public class TypeStorage {
 	}
 
 	public int getTypeLength(String type) {
-		for (String s : typeSet) {
+		for (String s : typeMap.keySet()) {
 			if (s.equals(type)) {
 				return typeMap.get(type);
 			}
