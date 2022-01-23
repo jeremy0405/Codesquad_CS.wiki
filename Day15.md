@@ -26,7 +26,7 @@ public class App {
 
 나는 단순히 변수의 스코프가 `local`에서는 `foo()`메서드이기 때문에 `local`의 `number`는 항상 전역변수가 값이 할당된 이후에 사용되니까 에러가 발생하지 않는다고 생각했다.
 
-그런데 `lambda`도 항상 `number`가 값이 할당된 이후에 사용된다. 하지만 컴파일 에러가 발생하는데 이는 함수의 스코프가 App Class이기 때문이다. 결국 내가 생각한 이유가 맞았다.
+그런데 `lambda`도 항상 `number`가 값이 할당된 이후에 사용된다. 하지만 컴파일 에러가 발생하는데 이는 함수의 스코프가 App Class이기 때문(lexical scope규칙을 갖음)이다. [이와 관련해 마스터즈 멤버 K가 남겨주신 링크](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html#accessing-local-variables)
 
 나는 여기까지만 생각하고 넘어갔었는데 밀러는 한 단계 더 고민했던 것 같다. (대단하다..)
 
