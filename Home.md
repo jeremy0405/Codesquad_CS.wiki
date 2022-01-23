@@ -14,4 +14,4 @@ Codesquad CS 회고작성 Wiki
 
 ## Week3
 
-[Day11](https://github.com/jeremy0405/Codesquad/wiki/Day11), [Day12](https://github.com/jeremy0405/Codesquad/wiki/Day12)
+[Day11](https://github.com/jeremy0405/Codesquad/wiki/Day11), [Day12](https://github.com/jeremy0405/Codesquad/wiki/Day12), [Day14](https://github.com/jeremy0405/Codesquad/wiki/Day14), [Day15](https://github.com/jeremy0405/Codesquad/wiki/Day15)
