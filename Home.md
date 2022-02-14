@@ -24,4 +24,4 @@ Codesquad CS 회고작성 Wiki
 
 ## Week4
 
-[Day21](https://github.com/jeremy0405/Codesquad/wiki/Day21), [Day22](https://github.com/jeremy0405/Codesquad/wiki/Day22), [Day23, 24](https://tough-carrot-48b.notion.site/HTTP-5d84772240a84fc7889fd7dbadb4264c)
+[Day21](https://github.com/jeremy0405/Codesquad/wiki/Day21), [Day22](https://github.com/jeremy0405/Codesquad/wiki/Day22), [Day23, 24 정리 노션](https://tough-carrot-48b.notion.site/HTTP-5d84772240a84fc7889fd7dbadb4264c)
