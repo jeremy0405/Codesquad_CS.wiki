@@ -21,3 +21,7 @@ Codesquad CS 회고작성 Wiki
 ## Week3
 
 [Day16](https://github.com/jeremy0405/Codesquad/wiki/Day16), [Day17](https://github.com/jeremy0405/Codesquad/wiki/Day17), [Day19](https://github.com/jeremy0405/Codesquad/wiki/Day19), [Day20](https://github.com/jeremy0405/Codesquad/wiki/Day20)
+
+## Week4
+
+[Day21](https://github.com/jeremy0405/Codesquad/wiki/Day21), [Day22](https://github.com/jeremy0405/Codesquad/wiki/Day22), [Day23, 24]https://tough-carrot-48b.notion.site/HTTP-5d84772240a84fc7889fd7dbadb4264c
